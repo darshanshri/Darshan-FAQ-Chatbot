@@ -1,0 +1,8 @@
+langchain
+faiss-cpu
+sentence-transformers
+pypdf
+fastapi
+uvicorn
+requests
+streamlit
